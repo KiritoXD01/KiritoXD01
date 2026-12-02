@@ -12,7 +12,7 @@ cv:
 
   sections:
     "About Me":
-      - "Full-stack developer with 5+ years building scalable web applications using Vue.js, Laravel, and Node.js. Expertise in modern frontend frameworks (Vue 3, Nuxt, Inertia) paired with backend architecture (Laravel, NestJS). Skilled in real-time systems, performance optimization, and deploying production-ready applications. Passionate about building responsive, data-driven UIs with composable, maintainable code."
+      - "Full-stack engineer with nearly 8 years building production web applications in Laravel and Vue.js (Inertia, Livewire, Nuxt). Experience delivering client projects end-to-end — admin dashboards, real-time features, multi-tenant systems, and deployments on Laravel Forge and Laravel Cloud — and maintaining production PHP, Python, and JavaScript codebases."
 
     "Experience":
       - company: "Neural"
@@ -20,23 +20,11 @@ cv:
         start_date: "2024-11"
         end_date: "present"
         location: "Remote"
-        summary: "Help maintain and improve the codebase, ensuring it is secure with the latest security patches and code mitigation."
+        summary: "Maintain and improve the codebase, keeping it secure with current security patches and code mitigation."
         highlights:
-          - "Ensure PHP/Python/JS Code is secure, performant, and maintainable"
-          - "Maintain CI/CD pipelines for automated testing and deployment"
-          - "Make sure the code is up to date with the latest security patches and best practices"
-          - "Help implement major features and maintain the codebase with security patches"
-      - company: "Curotec"
-        position: "Laravel Developer"
-        start_date: "2025-10"
-        end_date: "2026-01"
-        location: "Remote"
-        summary: "Develop and maintain backend services and APIs using Laravel; collaborate on deployments and performance improvements."
-        highlights:
-          - "Design and implement REST APIs and background processing for production systems."
-          - "Collaborate with frontend and DevOps teams to deliver end-to-end features."
-          - "Implement Critical fixes for Livewire rendering issues"
-          - "Optimize Queue Job executions"
+          - "Keep PHP, Python, and JavaScript code secure, performant, and maintainable."
+          - "Maintain CI/CD pipelines for automated testing and deployment."
+          - "Implement major features while keeping the codebase up to date with security patches and best practices."
 
       - company: "Elaniin"
         position: "Backend Developer"
@@ -47,15 +35,26 @@ cv:
         highlights:
           - "Built multiple Laravel + Inertia + Vue.js projects for rapid admin panel delivery."
           - "Developed responsive UIs using Vue 3 Composition API and Nuxt for dynamic dashboards and data visualization."
-          - "Architected NFT game backend with NestJS and Socket.IO; integrated real-time game state with Vue.js frontends."
+          - "Architected an NFT game backend with NestJS and Socket.IO; integrated real-time game state with Vue.js frontends."
           - "Integrated Firebase services (Auth, Firestore, Cloud Functions, Messaging) with Vue.js client applications."
           - "Managed container-based deployments with Docker and CapRover; used Laravel Forge for cloud infrastructure."
+
+      - company: "Curotec"
+        position: "Laravel Developer"
+        start_date: "2025-10"
+        end_date: "2026-01"
+        location: "Remote"
+        summary: "Developed and maintained backend services and APIs using Laravel; collaborated on deployments and performance improvements."
+        highlights:
+          - "Designed and implemented REST APIs and background processing for production systems."
+          - "Implemented critical fixes for Livewire rendering issues and optimized queue job execution."
+          - "Collaborated with frontend and DevOps teams to deliver end-to-end features."
 
       - company: "Grupo VOPM"
         position: "PHP Developer"
         start_date: "2020-08"
         end_date: "2021-06"
-        location: "On Site"
+        location: "On-site"
         summary: "Implemented web applications, optimized database queries, and developed ETL workflows for data consolidation."
         highlights:
           - "Developed PHP/MySQL applications and improved application performance through query optimization."
@@ -65,11 +64,11 @@ cv:
         position: "Senior Lead Software Engineer"
         start_date: "2019-10"
         end_date: "2020-06"
-        location: "On Site"
-        summary: "Led full-stack engineering for WiFi hotspot management platform and event attendance PWA, integrating hardware, analytics, and Vue.js frontends."
+        location: "On-site"
+        summary: "Led full-stack engineering for a WiFi hotspot management platform and event attendance PWA, integrating hardware, analytics, and Vue.js frontends."
         highlights:
           - "Architected and deployed a Vue.js PWA for student event attendance with QR code generation and scanning for real-time access verification."
-          - "Maintained and expanded hotspot management platform; integrated Aruba, Ruckus, Fortinet, and TP-Link access points."
+          - "Maintained and expanded the hotspot management platform; integrated Aruba, Ruckus, Fortinet, and TP-Link access points."
           - "Implemented RADIUS-based authentication, quotas, and bandwidth control systems with Vue.js-powered admin dashboards."
           - "Delivered interactive analytics dashboards and captive portal integrations using Vue.js for marketing and user insights."
 
@@ -77,7 +76,7 @@ cv:
         position: "Software Developer"
         start_date: "2019-01"
         end_date: "2019-10"
-        location: "On Site"
+        location: "On-site"
         summary: "Contributed to backend development using PHP and Laravel; supported releases and bug fixes."
         highlights:
           - "Implemented core backend features and participated in release cycles."
@@ -85,33 +84,18 @@ cv:
     projects:
       - name: "[SheetThis](https://sheetthis.com)"
         end_date: "present"
-        summary: "Workforce management platform with GPS verification, real-time analytics, and mobile clock-in built with Laravel and Vue.js."
+        summary: "Workforce management platform with GPS verification, real-time analytics, and mobile clock-in, built with Laravel and Vue.js."
         highlights:
-          - "Built full-stack application using Laravel backend and Vue.js/Inertia frontend for seamless real-time data sync."
-          - "Designed interactive GPS-based clock-in UI and employee time tracking dashboard with Vue.js reactive components."
-          - "Implemented real-time workforce analytics dashboards with live data visualization and filtering."
-          - "Architected system to scale for multiple companies and teams with multi-tenant support."
-          - "Deployed and maintained on Laravel Cloud with optimized Vue.js bundle delivery."
+          - "Built a full-stack Laravel and Vue.js/Inertia application with real-time data sync, GPS-based clock-in, and employee time-tracking dashboards."
+          - "Architected multi-tenant support so the platform can scale across multiple companies and teams."
+          - "Deployed and maintained the app on Laravel Cloud with optimized Vue.js bundle delivery."
 
       - name: "[Cuernudos](https://cuernudos.com)"
         end_date: "present"
-        summary: "Anonymous community platform for sharing stories with real-time feed, moderation, and performance-optimized UI."
+        summary: "Anonymous community platform for sharing stories, with a real-time feed, moderation, and a performance-optimized UI."
         highlights:
-          - "Built as full-stack Laravel + Livewire application with reactive Vue.js components for dynamic content loading."
-          - "Implemented real-time feed with lazy loading, infinite scroll, and optimized rendering for high-volume user interactions."
-          - "Designed anonymity-first frontend with client-side encryption and privacy controls."
-          - "Integrated automated content moderation system with admin dashboards built in Vue.js."
-          - "Deployed and maintained on Laravel Cloud with CDN optimization for media delivery."
-
-      - name: "[Personal Portfolio](https://javierdev.dev)"
-        end_date: "present"
-        summary: "Personal portfolio and blog showcasing full-stack projects and technical expertise in Vue.js and Laravel."
-        highlights:
-          - "Built with Nuxt 3 and Vue.js for modern, performant static generation with dynamic routing."
-          - "Features interactive project showcase, blog section, and real-time contact form integration."
-          - "Designed custom animations and responsive UI components using Vue 3 Composition API and Tailwind CSS."
-          - "SEO-optimized with Nuxt's built-in SSG and meta tag management."
-          - "Deployed on Vercel with automatic deployments and edge optimization."
+          - "Built a full-stack Laravel + Livewire application with reactive Vue.js components, lazy loading, and infinite scroll for a high-volume real-time feed."
+          - "Designed an anonymity-first frontend with client-side encryption and privacy controls, plus automated content moderation and Vue.js admin dashboards."
 
     "Education":
       - institution: "UNAPEC"
@@ -119,23 +103,33 @@ cv:
         start_date: "2018-09"
         end_date: "2023-10"
         location: "Dominican Republic"
-        highlights:
-          - "Certified Laravel Developer"
-          - "NestJS Fundamentals"
-          - "MongoDB PHP Developer Path"
+
+    "Certifications":
+      - "Certified Laravel Developer, NestJS Fundamentals, MongoDB PHP Developer Path"
 
     "Skills":
       - label: "Frontend"
         details: "Vue.js (3, Composition API), Nuxt 3, Inertia.js, Tailwind CSS, Vite, Pinia, Alpine.js"
       - label: "Backend"
-        details: "PHP (Laravel), NestJS, REST APIs, GraphQL, MySQL, MongoDB, Redis, Queues"
+        details: "PHP (Laravel, Livewire), NestJS, Python, REST APIs, GraphQL, MySQL, MongoDB, Redis, Queues"
       - label: "DevOps & Cloud"
-        details: "AWS (EC2, S3, RDS), GCP (Cloud Run), DigitalOcean, Docker, NGINX, CapRover, Laravel Forge, Laravel Cloud, Vercel"
+        details: "CI/CD, AWS (EC2, S3, RDS), GCP (Cloud Run), DigitalOcean, Docker, NGINX, CapRover, Laravel Forge, Laravel Cloud, Vercel"
       - label: "Other"
         details: "Socket.IO, ETL, Firebase, Pentaho Data Integration, PWA Development"
+
+    "Languages":
+      - "Spanish, English"
 
 locale:
   language: english
 
 design:
   theme: classic
+  header:
+    space_below_name: "0.5cm"
+    space_below_connections: "0.5cm"
+  section_titles:
+    space_above: "0.4cm"
+    space_below: "0.25cm"
+  sections:
+    space_between_regular_entries: "1em"
