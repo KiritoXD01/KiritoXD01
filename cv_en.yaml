@@ -12,7 +12,7 @@ cv:
 
   sections:
     "About Me":
-      - "Full-stack engineer with nearly 8 years building production web applications in Laravel and Vue.js (Inertia, Livewire, Nuxt). Experience delivering client projects end-to-end — admin dashboards, real-time features, multi-tenant systems, and deployments on Laravel Forge and Laravel Cloud — and maintaining production PHP, Python, and JavaScript codebases."
+      - "Full-stack engineer with nearly 8 years building production web applications in Laravel, Vue.js (Inertia, Livewire, Nuxt), React, and Python. Experience delivering client projects end-to-end — admin dashboards, real-time features, multi-tenant systems, and deployments on Laravel Forge and Laravel Cloud — and maintaining production codebases."
 
     "Experience":
       - company: "Neural"
@@ -109,7 +109,7 @@ cv:
 
     "Skills":
       - label: "Frontend"
-        details: "Vue.js (3, Composition API), Nuxt 3, Inertia.js, Tailwind CSS, Vite, Pinia, Alpine.js"
+        details: "Vue.js (3, Composition API), Nuxt 3, React, Inertia.js, Tailwind CSS, Vite, Pinia, Alpine.js"
       - label: "Backend"
         details: "PHP (Laravel, Livewire), NestJS, Python, REST APIs, GraphQL, MySQL, MongoDB, Redis, Queues"
       - label: "DevOps & Cloud"
