@@ -82,21 +82,6 @@ cv:
           - "Implementé funcionalidades backend centrales y participé en ciclos de lanzamiento."
 
     proyectos:
-      - name: "[SheetThis](https://sheetthis.com)"
-        end_date: "present"
-        summary: "Plataforma de gestión de personal con verificación GPS, analítica en tiempo real y registro de entrada móvil, construida con Laravel y Vue.js."
-        highlights:
-          - "Construí una aplicación full-stack con Laravel y Vue.js/Inertia, con sincronización de datos en tiempo real, registro de entrada con GPS y dashboards de control de horarios."
-          - "Diseñé soporte multi-tenant para que la plataforma escale a múltiples empresas y equipos."
-          - "Desplegué y mantuve la aplicación en Laravel Cloud con entrega optimizada del bundle de Vue.js."
-
-      - name: "[Cuernudos](https://cuernudos.com)"
-        end_date: "present"
-        summary: "Plataforma comunitaria anónima para compartir historias, con feed en tiempo real, moderación y una interfaz optimizada para el rendimiento."
-        highlights:
-          - "Construí una aplicación full-stack con Laravel + Livewire y componentes reactivos en Vue.js, con carga diferida y scroll infinito para un feed en tiempo real de alto volumen."
-          - "Diseñé un frontend con el anonimato como prioridad, con cifrado del lado del cliente y controles de privacidad, e integré moderación automática de contenido con dashboards de administración en Vue.js."
-
       - name: "[Yum Dashboard](https://yum-dashboard.laravel.cloud)"
         summary: "Dashboard de administración para franquicias de restaurantes, con una interfaz reactiva en Livewire desplegada en Laravel Cloud."
         highlights:

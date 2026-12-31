@@ -82,21 +82,6 @@ cv:
           - "Implemented core backend features and participated in release cycles."
 
     projects:
-      - name: "[SheetThis](https://sheetthis.com)"
-        end_date: "present"
-        summary: "Workforce management platform with GPS verification, real-time analytics, and mobile clock-in, built with Laravel and Vue.js."
-        highlights:
-          - "Built a full-stack Laravel and Vue.js/Inertia application with real-time data sync, GPS-based clock-in, and employee time-tracking dashboards."
-          - "Architected multi-tenant support so the platform can scale across multiple companies and teams."
-          - "Deployed and maintained the app on Laravel Cloud with optimized Vue.js bundle delivery."
-
-      - name: "[Cuernudos](https://cuernudos.com)"
-        end_date: "present"
-        summary: "Anonymous community platform for sharing stories, with a real-time feed, moderation, and a performance-optimized UI."
-        highlights:
-          - "Built a full-stack Laravel + Livewire application with reactive Vue.js components, lazy loading, and infinite scroll for a high-volume real-time feed."
-          - "Designed an anonymity-first frontend with client-side encryption and privacy controls, plus automated content moderation and Vue.js admin dashboards."
-
       - name: "[Yum Dashboard](https://yum-dashboard.laravel.cloud)"
         summary: "Administration dashboard for restaurant franchises, with a reactive Livewire interface deployed on Laravel Cloud."
         highlights:
