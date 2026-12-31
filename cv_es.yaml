@@ -97,6 +97,24 @@ cv:
           - "Construí una aplicación full-stack con Laravel + Livewire y componentes reactivos en Vue.js, con carga diferida y scroll infinito para un feed en tiempo real de alto volumen."
           - "Diseñé un frontend con el anonimato como prioridad, con cifrado del lado del cliente y controles de privacidad, e integré moderación automática de contenido con dashboards de administración en Vue.js."
 
+      - name: "[Yum Dashboard](https://yum-dashboard.laravel.cloud)"
+        summary: "Dashboard de administración para franquicias de restaurantes, con una interfaz reactiva en Livewire desplegada en Laravel Cloud."
+        highlights:
+          - "Construí una interfaz reactiva con Livewire para que las franquicias de restaurantes operen el día a día desde un solo dashboard de administración."
+          - "Desplegué la aplicación en Laravel Cloud con despliegues sin downtime, usando Laravel, Livewire, PostgreSQL y TailwindCSS."
+
+      - name: "[Secure Fields](https://kiritoxd01.github.io/secure-fields/)"
+        summary: "Cifrado de campos de código abierto e independiente del lenguaje para apps web. Experimental y sin auditoría de seguridad. Los paquetes no están publicados."
+        highlights:
+          - "Diseñé un protocolo independiente del lenguaje que cifra campos seleccionados en el navegador con la clave pública del backend y guarda la clave privada solo en infraestructura de confianza."
+          - "Publiqué un sitio experimental de especificación y documentación, con licencia MIT. El proyecto no ha pasado una auditoría de seguridad y los paquetes no están publicados."
+
+      - name: "[Document Validation](https://kiritoxd01.github.io/document-validation/)"
+        summary: "Librería PHP con licencia MIT que valida números de cédula de República Dominicana. Publicada en Packagist. Solo admite República Dominicana."
+        highlights:
+          - "Construí una librería Composer para PHP 8.4 que valida la cédula de identidad y electoral de República Dominicana en formato XXX-XXXXXXX-X o como 11 dígitos."
+          - "La publiqué en Packagist como kiritoxd01/document-validation v2.0.0. La documentación está en https://kiritoxd01.github.io/document-validation/."
+
     "Educación":
       - institution: "UNAPEC"
         area: "Ingeniería de Software"

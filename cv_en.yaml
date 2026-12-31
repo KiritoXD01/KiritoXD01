@@ -97,6 +97,24 @@ cv:
           - "Built a full-stack Laravel + Livewire application with reactive Vue.js components, lazy loading, and infinite scroll for a high-volume real-time feed."
           - "Designed an anonymity-first frontend with client-side encryption and privacy controls, plus automated content moderation and Vue.js admin dashboards."
 
+      - name: "[Yum Dashboard](https://yum-dashboard.laravel.cloud)"
+        summary: "Administration dashboard for restaurant franchises, with a reactive Livewire interface deployed on Laravel Cloud."
+        highlights:
+          - "Built a reactive Livewire interface so restaurant franchises can run day-to-day operations from one administration dashboard."
+          - "Deployed on Laravel Cloud with zero-downtime deploys, using Laravel, Livewire, PostgreSQL, and TailwindCSS."
+
+      - name: "[Secure Fields](https://kiritoxd01.github.io/secure-fields/)"
+        summary: "Open-source, language-agnostic field-level encryption for web apps. Experimental and not security-audited. Packages are not released."
+        highlights:
+          - "Designed a language-agnostic protocol that encrypts selected fields in the browser with a backend public key and keeps the private key on trusted backend infrastructure."
+          - "Published an experimental, MIT-licensed specification and documentation site. The project is not security-audited, and packages are not released."
+
+      - name: "[Document Validation](https://kiritoxd01.github.io/document-validation/)"
+        summary: "MIT-licensed PHP library that validates Dominican Republic cédula numbers. Published on Packagist. Only the Dominican Republic is supported."
+        highlights:
+          - "Built a Composer library for PHP 8.4 that validates the Dominican Republic identity and electoral card as XXX-XXXXXXX-X or as 11 digits."
+          - "Published on Packagist as kiritoxd01/document-validation v2.0.0. Documentation is at https://kiritoxd01.github.io/document-validation/."
+
     "Education":
       - institution: "UNAPEC"
         area: "Software Engineering"
